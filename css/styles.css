@@ -67,20 +67,211 @@ p {
 
 .button-link {
     display: inline-block;
-    color: var(--color-accent);
-    text-decoration: var(--color-on-accent);
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
     border-radius: var(--radius-pill);
-    padding: 0;
+    padding: 0.75rem 1.5rem;
     font-weight: 600;
 }
 
 /* Encabezado y navegación */
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.navigation a {
+    font-size: 0.875rem;
+    color: var(--color-text);
+}
+
+.navigation a:hover {
+    color: var(--color-accent);
+}
 
 /* Hero */
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    line-height: 1.15;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--color-accent);
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 1.5rem auto;
+}
+
+.subscription-form {
+    display: flex;
+    align-items: center;
+    max-width: 450px;
+    margin: 2rem auto;
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-pill);
+    padding: 5px;
+    position: relative;
+}
+
+.subscription-form input {
+    flex: 1;
+    min-width: 0;
+    background-color: transparent;
+    color: var(--color-text);
+    border: none;
+    padding: 0.75rem;
+}
+
+.subscription-form button {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border: none;
+    border-radius: var(--radius-pill);
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.subscription-form label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.subscription-form button:hover,
+.button-link:hover {
+    opacity: 0.85;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 1.5rem;
+    background: radial-gradient(
+        ellipse at top,
+        rgba(214, 249, 138, 0.12),
+        transparent 70%
+    );
+}
+
+.subscription-form input:user-invalid {
+    color: var(--color-error);
+}
 
 /* Nosotros */
+.about {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.about h2 {
+    font-size: clamp(1.75rem, 3vw, 3rem);
+    line-height: 1.2;
+}
+
+.about-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-card);
+}
+
+.about,
+.services {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+}
+
+.about-content,
+.services-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.about h2,
+.services h2 {
+    font-size: clamp(1.75rem, 3vw, 3rem);
+    line-height: 1.2;
+}
 
 /* Servicios */
+.services-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.service-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.service-icon {
+    width: 48px;
+    height: 48px;
+    padding: 12px;
+    background-color: var(--color-accent);
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.service-item h3 {
+    /* Tamaño de fuente */
+    /* Peso de fuente */
+    /* Margen inferior */
+}
+
+/* Mejora de accesibilidad de reducción de animaciones */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
 
 /* Preguntas frecuentes y Boletín */
 
