@@ -3,13 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>valhalla-landing</title>
+    <title>Valhalla | Auditoría de software</title>
 
         <!-- CSS vanilla -->
     <link rel="stylesheet" href="./css/styles.css">
 
+    <!-- Tipografía Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"> 
+
 </head>
 <body>
+        <!-- Encabezado -->
+    <header id="home">
+
+        <div class="header-content">
+
+            <a href="#home" class="logo">
+                Valhalla
+            </a>
+
+            <!-- Navegación -->
+            <nav class="navigation" aria-label="Navegación principal">
+
+                <a href="#home">Inicio</a>
+
+                <a href="#about">Nosotros</a>
+
+                <a href="#services">Servicios</a>
+
+                <a href="#faq">Preguntas</a>
+
+                <a href="#testimonials">Testimonios</a>
+
+                <a href="#pricing">Precios</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+        <!-- Contenido principal -->
+         <section class="hero">
+        <h1>
+            <span>Soluciones inteligentes para hacer crecer </span>
+            tu negocio en línea
+        </h1>
+
+        <!-- Descripción -->
+
+         <p>
+            Auditamos tu código, detectamos riesgos antes de que lleguen
+            a producción y te ayudamos a lanzar software confiable.
+        </p>
+
+         <!-- Formulario de suscripción -->
+        <form class="subscription-form">
+
+            <label for="hero-email">Correo electrónico</label>
+
+            <input
+                type="email"
+                id="hero-email"
+                name="email"
+                placeholder="correo@ejemplo.com"
+                required
+            >
+
+            <button type="submit">Suscribirme</button>
+
+        </form>
+
+        </section>
+        
+    </main>
     
 </body>
 </html>
