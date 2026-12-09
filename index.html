@@ -82,11 +82,13 @@
         <!-- Sección Nosotros -->
         <section id="about" class="about" aria-label="Nosotros">
 
-            <div>
+            <div class="about-content">
 
-                <h2 class="section-label">El mejor lugar para auditar tu software</h2>
+                <span class="section-label">Nosotros</span>
+
+                <h2>El mejor lugar para auditar tu software</h2>
                 
-                <p class="about-content">	
+                <p>	
 
                     Combinamos revisiones humanas y herramientas automáticas para encontrar errores, 
                     vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades 
@@ -95,11 +97,12 @@
                 </p>
                 
                 <a class="button-link" href="#services">Conoce más →</a>
-                
-                <img class="about-image" src="./assets/img/about.jpg" 
-                alt="Programador en su computador digitando" loading="lazy">
+            
 
             </div>
+
+                <img class="about-image" src="./assets/img/about.jpg" 
+                alt="Programador en su computador digitando" loading="lazy">
 
         </section>
 
@@ -168,7 +171,165 @@
 
         </section>
 
+        <!-- Sección Preguntas frecuentes y Boletín -->
+        <section id="faq" class="faq">
+            <div class="faq-content">
+
+                <h2>Preguntas frecuentes</h2>
+
+                <!-- Preguntas desplegables -->
+                <details class="faq-item">
+                    <summary>¿Cómo me registro en el servicio?</summary>
+                    <p>
+                        Déjanos tu correo y un asesor te contactará
+                        en menos de 24 horas.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Qué debo preparar antes de empezar?</summary>
+                    <p>
+                        Acceso de lectura a tu repositorio y 
+                        una breve descripción de tu producto.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+                    <p>
+                        No. Nuestro reporte está pensado para que cualquier persona del 
+                        negocio entienda las prioridades.
+                    </p>
+                </details>
+
+            </div>
+
+                    <!-- Boletín de suscripción -->
+            <div class="newsletter">
+
+                <h2>¿Cómo podemos ayudarte?</h2>
+
+                <p>
+                    Suscríbete a nuestro boletín y recibe novedades sobre seguridad y 
+                    buenas prácticas.
+                </p>
+
+                <form class="subscription-form">
+
+                    <label for="newsletter-email">Correo electrónico</label>
+                    <input type="email" name="email" id="newsletter-email"
+                    placeholder="correo@ejemplo.com" required>
+                    <button type="submit">Suscribirme</button>
+
+                </form>
+
+            </div>
+
+            
+        </section>
+
+                <!-- Sección Testimonios -->
+        <section id="testimonials" class="testimonials">
+
+            <span class="section-label">Testimonios</span>
+
+            <h2>Lo que dicen nuestros clientes</h2>
+
+            <!-- Tarjetas de testimonios -->
+             <div class="testimonials-list">
+                <article id="testimonial-1" class="testimonial">
+                    <div class="testimonial-profile">
+
+                        <img src="./assets/img/amelia.jpeg" alt=""
+                        class="testimonial-image"
+                        loading="lazy">
+
+                        <div>
+                            <h3>Amelia Ortiz</h3>
+                            <p>Gerente general</p>
+                        </div>
+
+                    </div>
+                    <blockquote>
+                        Encontraron en una semana problemas que
+                        llevábamos meses sin ver. El reporte fue clarísimo.
+                    </blockquote>
+
+                </article>
+
+                <article id="testimonial-2" class="testimonial">
+                    <div class="testimonial-profile">
+
+                        <img src="./assets/img/jacobo.jpeg" alt=""
+                        class="testimonial-image"
+                        loading="lazy">
+
+                        <div>
+                            <h3>Jacobo Restrepo</h3>
+                            <p>CTO</p>
+                        </div>
+
+                    </div>
+                    <blockquote>
+                        Su revisión nos ayudó a lanzar la nueva versión sin incidentes. 
+                        Ahora auditamos cada trimestre.
+                    </blockquote>
+
+                </article>
+
+                <article id="testimonial-3" class="testimonial">
+                    <div class="testimonial-profile">
+
+                        <img src="./assets/img/mariana.jpeg" alt=""
+                        class="testimonial-image"
+                        loading="lazy">
+
+                        <div>
+                            <h3>Mariana Quintero</h3>
+                            <p>Líder de producto</p>
+                        </div>
+
+                    </div>
+                    <blockquote>
+                        Por fin un reporte técnico que todo el equipo entiende. 
+                        Las prioridades quedaron claras desde el día uno.
+                    </blockquote>
+
+                </article>
+
+             </div>
+
+                <!-- Indicadores del carrusel -->
+        <nav class="testimonials-indicators" aria-label="Navegación de testimonios">
+
+            <a href="#testimonial-1" aria-label="Ver primer testimonio"></a>
+
+            <a href="#testimonial-2" aria-label="Ver segundo testimonio"></a>
+
+            <a href="#testimonial-3" aria-label="Ver tercer testimonio"></a>
+
+        </nav>
+
+        </section>
+
     </main>
-    
+
+        <!-- Pie de página -->
+    <footer class="footer">
+
+        <!-- Derechos reservados -->
+         <p>© 2026 Valhalla. Todos los derechos reservados.</p>
+
+        <!-- Navegación del footer -->
+         <nav class="footer-navigation" aria-label="Navegación del pie de página">
+            <a href="#about">Nosotros</a>
+            <a href="#services">Servicios</a>
+            <a href="#testimonials">Testimonios</a>
+            <a href="#home">Volver arriba ↑</a>
+         </nav>
+
+    </footer>
+
 </body>
 </html>
+    
