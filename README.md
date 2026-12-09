@@ -90,15 +90,7 @@ También fue necesario investigar el funcionamiento de propiedades como `clamp()
 
 Otra dificultad fue incorporar Tailwind sin afectar los estilos que ya estaban desarrollados con CSS vanilla.
 
-## Capturas de pantalla
 
-### Versión móvil — 375 px
-
-![Versión móvil](./assets/screenshots/mobile.png)
-
-### Versión escritorio — 1440 px
-
-![Versión escritorio](./assets/screenshots/desktop.png)
 
 ### Validación HTML — W3C
 
