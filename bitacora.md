@@ -1,35 +1,80 @@
-### Encabezado y sección Hero
+# Bitácora de desarrollo — Valhalla
 
-Comencé a construir la estructura HTML utilizando etiquetas semánticas como header, nav, main y section.
+**Coder:** Brayan Garcia Ruiz
 
-Utilicé la IA para revisar el código que había desarrollado, identificar elementos faltantes y comprender la relación entre las etiquetas label e input de un formulario. También corregí la distribución del título principal para poder aplicar diferentes colores mediante CSS.
+**Fecha:** 9 de diciembre de 2026.
 
-Implementé la validación nativa del correo electrónico sin necesidad de utilizar JavaScript.
+## Etapa 1 — Análisis e inicialización
 
-### Nosotros y Servicios
+Comencé leyendo las instrucciones de la prueba técnica para identificar los requisitos obligatorios, las restricciones y los elementos adicionales que podía implementar.
 
-Continué con la estructura HTML de la página, desarrollando las secciones Nosotros y Servicios según el diseño de referencia.
+Posteriormente, organicé las carpetas y archivos del proyecto, inicialicé el repositorio y establecí una estrategia de trabajo mediante ramas de Git.
 
-Organicé los textos, las imágenes y los enlaces utilizando etiquetas semánticas. Para representar los servicios, utilicé una lista con sus respectivos títulos, descripciones e íconos SVG.
+Utilicé la inteligencia artificial como apoyo para organizar las etapas de desarrollo y comprender mejor los requisitos.
 
-Consulté a la IA sobre la organización de los elementos, la jerarquía de los títulos y el uso del atributo alt en imágenes decorativas.
+## Etapa 2 — Desarrollo del HTML
 
-Finalmente, registré los cambios mediante un commit y los subí a GitHub.
+Construí la estructura principal de la página utilizando etiquetas semánticas como `header`, `nav`, `main`, `section`, `article` y `footer`.
 
-### Preguntas frecuentes y Boletín
+Dividí el contenido en las siguientes secciones:
 
-Desarrollé la sección de preguntas frecuentes utilizando las etiquetas details y summary, las cuales permiten desplegar información sin necesidad de JavaScript.
+- Encabezado y Hero.
+- Nosotros.
+- Servicios.
+- Preguntas frecuentes y boletín.
+- Testimonios.
+- Footer.
 
-Consulté a la IA sobre el funcionamiento de estas etiquetas y cómo organizar los elementos para facilitar su posterior distribución mediante CSS Grid.
+Durante esta etapa utilicé la inteligencia artificial para revisar la estructura, identificar posibles errores y comprender el uso de etiquetas como `details`, `summary` y `blockquote`.
 
-También reutilicé la estructura del formulario del Hero para crear el boletín, modificando los identificadores para evitar duplicarlos y mantener la accesibilidad.
+También incorporé etiquetas asociadas a los formularios, textos alternativos para las imágenes y atributos de accesibilidad.
 
-### Testimonios y pie de página
+## Etapa 3 — Desarrollo del CSS
 
-Finalicé la estructura HTML obligatoria desarrollando las secciones de testimonios y pie de página.
+Comencé definiendo las variables correspondientes al sistema de diseño, incluyendo colores, tipografía y bordes redondeados.
 
-Consulté a la IA sobre el uso de las etiquetas article y blockquote, comprendiendo sus diferencias respecto a div y p.
+Posteriormente, desarrollé los estilos generales y los componentes reutilizables, como botones, formularios y etiquetas de sección.
 
-Organicé los testimonios en tarjetas independientes y agregué enlaces internos para preparar el funcionamiento del carrusel sin JavaScript.
+Utilicé Flexbox y CSS Grid para distribuir los elementos de las diferentes secciones.
 
-También incorporé los enlaces de navegación del footer y revisé la organización general del documento HTML.
+Durante esta etapa tuve dudas sobre el funcionamiento de `clamp()`, `span`, el posicionamiento de elementos y la distribución del espacio mediante Flexbox. Utilicé ChatGPT para comprender estos conceptos mediante explicaciones y ejemplos.
+
+También recibí asistencia para identificar y eliminar estilos duplicados, completar propiedades pendientes y reorganizar el archivo CSS.
+
+## Etapa 4 — Diseño responsive e interacciones
+
+Trabajé con un enfoque mobile-first, incorporando media queries para adaptar la página a diferentes tamaños de pantalla.
+
+Implementé un menú móvil mediante un checkbox y selectores CSS, evitando el uso de JavaScript personalizado.
+
+Para los testimonios utilicé Scroll Snap, enlaces internos y selectores que permiten destacar una tarjeta al seleccionarla.
+
+Durante esta etapa recibí asistencia para comprender propiedades como `calc()`, `minmax()` y selectores como `:checked`, `:target` y `:has()`.
+
+También incorporé estilos de accesibilidad para mantener visible el foco del teclado y respetar las preferencias de reducción de animaciones.
+
+## Etapa 5 — Implementación de Tailwind CSS
+
+Decidí implementar el Plus A utilizando Tailwind CSS v3 mediante CDN.
+
+Configuré los colores y la tipografía del proyecto y desactivé Preflight para evitar interferencias con los estilos anteriores.
+
+Incorporé una sección de precios con tres planes, destacando visualmente el plan Pro.
+
+Utilicé la inteligencia artificial para comprender la configuración de Tailwind, conocer las equivalencias entre sus clases y CSS tradicional y complementar las tarjetas de precios.
+
+Finalmente, recibí asistencia para consolidar y organizar el código HTML completo.
+
+## Etapa 6 — Documentación y entrega
+
+Preparé la documentación del proyecto mediante el README, la bitácora y el registro de consultas realizadas a la inteligencia artificial.
+
+Como parte de la entrega, quedan por comprobar la visualización en diferentes resoluciones, la validación del HTML mediante W3C y el funcionamiento de la página desplegada en GitHub Pages.
+
+## Reflexión final
+
+Durante el desarrollo pude comprender mejor la importancia de organizar el código, reutilizar estilos y separar las diferentes etapas mediante Git.
+
+La inteligencia artificial me permitió resolver dudas, agilizar el desarrollo, revisar errores y comprender propiedades que anteriormente desconocía. Su participación también incluyó propuestas de código y la consolidación de archivos.
+
+El principal aprendizaje fue comprender cómo combinar HTML semántico, CSS vanilla y un framework como Tailwind sin generar conflictos entre los estilos.
