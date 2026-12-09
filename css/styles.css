@@ -199,6 +199,56 @@ h2 {
     color: var(--color-accent);
 }
 
+/* Control del menú móvil */
+
+.header-content {
+    position: relative;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.menu-toggle,
+.menu-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    font-size: 1.75rem;
+    color: var(--color-accent);
+    cursor: pointer;
+}
+
+.menu-toggle:focus-visible + .menu-button {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+.navigation {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu-toggle:checked ~ .navigation {
+    display: flex;
+}
+
+.navigation a {
+    padding: 0.5rem;
+}
+
 
 /* ========================================
    Hero
@@ -487,6 +537,51 @@ h2 {
     background-color: var(--color-accent);
 }
 
+/* Testimonio seleccionado mediante un enlace */
+
+.testimonial:target {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.testimonial:target p {
+    color: var(--color-on-accent);
+}
+
+/* Retirar el destacado inicial al seleccionar otro */
+
+.testimonials-list:has(.testimonial:target)
+.testimonial:first-child:not(:target) {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+}
+
+.testimonials-list:has(.testimonial:target)
+.testimonial:first-child:not(:target) p {
+    color: var(--color-muted);
+}
+
+/* Indicador seleccionado */
+
+.testimonials-indicators a:first-child::after {
+    background-color: var(--color-accent);
+}
+
+.testimonials:has(.testimonial:target)
+.testimonials-indicators a::after {
+    background-color: var(--color-muted);
+}
+
+.testimonials:has(#testimonial-1:target)
+a[href="#testimonial-1"]::after,
+
+.testimonials:has(#testimonial-2:target)
+a[href="#testimonial-2"]::after,
+
+.testimonials:has(#testimonial-3:target)
+a[href="#testimonial-3"]::after {
+    background-color: var(--color-accent);
+}
 
 /* ========================================
    Footer
@@ -532,12 +627,137 @@ h2 {
    Media queries
 ======================================== */
 
-/* Pendiente: adaptación a tablet y escritorio */
+/* Tablet */
+@media (min-width: 640px) {
+
+    .about,
+    .services,
+    .faq {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+    }
+
+    .testimonial {
+        flex-basis: calc((100% - 1.5rem) / 2);
+    }
+
+    .hero {
+        padding: 5rem 2rem;
+    }
+
+}
+
+/* Escritorio */
+@media (min-width: 960px) {
+
+    /* Encabezado */
+
+    .header-content {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        padding: 1.5rem 2rem;
+    }
+
+    .menu-button,
+    .menu-toggle {
+        display: none;
+    }
+
+    .navigation,
+    .menu-toggle:checked ~ .navigation {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        width: auto;
+        gap: 1.5rem;
+    }
+
+    /* Hero */
+
+    .hero {
+        padding: 7rem 2rem;
+    }
+
+    /* Secciones principales */
+
+    .about,
+    .services,
+    .faq {
+        gap: 4rem;
+        padding: 5rem 2rem;
+    }
+
+    /* Testimonios */
+
+    .testimonials {
+        padding: 5rem 2rem;
+    }
+
+    .testimonial {
+        flex-basis: calc((100% - 3rem) / 3);
+    }
+
+    /* Footer */
+
+    .footer {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 2rem max(2rem, calc((100% - 1136px) / 2));
+        text-align: left;
+    }
+
+}
+
+/* Celulares pequeños */
+@media (max-width: 400px) {
+
+    .subscription-form {
+        flex-direction: column;
+        border-radius: var(--radius-card);
+        gap: 0.5rem;
+        padding: 0.75rem;
+    }
+
+    .subscription-form input,
+    .subscription-form button {
+        width: 100%;
+    }
+
+    .testimonial {
+        flex-basis: 95%;
+        padding: 1rem;
+    }
+
+    .testimonial-profile {
+        gap: 0.75rem;
+    }
+
+    .testimonial-image {
+        width: 44px;
+        height: 44px;
+    }
+
+}
 
 
 /* ========================================
    Accesibilidad: reducción de animaciones
 ======================================== */
+/* Evitar desbordamientos de texto */
+
+.service-item > div,
+.testimonial-profile > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Mantener visible el foco en campos inválidos */
+
+.subscription-form input:user-invalid:focus-visible {
+    outline: 2px solid var(--color-error);
+    outline-offset: 2px;
+}
 
 @media (prefers-reduced-motion: reduce) {
     html,
@@ -545,3 +765,5 @@ h2 {
         scroll-behavior: auto;
     }
 }
+
+
